@@ -1,14 +1,14 @@
 # Selenium Automation Framework
 ## Project Setup & Environment Configuration Guide
 
-**Project:** AutomationSelenium  
-**Project location:** `/Users/vinay/Coding/AutomationSelenium`  
-**Operating system:** macOS (Apple Silicon / ARM64)  
-**IDE:** Eclipse  
-**Programming language:** Java 21  
-**Build tool:** Apache Maven 3.9.9  
-**Version control:** Git  
-**Container platform:** Docker Desktop  
+**Project:** AutomationSelenium
+**Project location:** `/Users/vinay/Coding/AutomationSelenium`
+**Operating system:** macOS (Apple Silicon / ARM64)
+**IDE:** Eclipse
+**Programming language:** Java 21
+**Build tool:** Apache Maven 3.9.9
+**Version control:** Git
+**Container platform:** Docker Desktop
 **Architecture:** Hybrid — Local Development + Maven Wrapper + Docker
 
 ---

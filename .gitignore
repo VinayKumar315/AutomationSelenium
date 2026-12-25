@@ -16,6 +16,7 @@ target/
 *.log
 
 # Generated test artifacts
+screenshot/
 screenshots/
 reports/
 test-output/
