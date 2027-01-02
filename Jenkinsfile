@@ -9,6 +9,10 @@ pipeline {
     options {
         timestamps()
         skipDefaultCheckout(false)
+        buildDiscarder(logRotator(
+            numToKeepStr: '20',
+            artifactNumToKeepStr: '10'
+        ))
     }
 
     stages {
@@ -35,12 +39,21 @@ pipeline {
                 allowEmptyResults: true
             )
 
+            publishHTML(target: [
+                reportDir: 'target/cucumber-reports',
+                reportFiles: 'cucumber.html',
+                reportName: 'Cucumber HTML Report',
+                reportTitles: 'Cucumber Test Report',
+                keepAll: true,
+                alwaysLinkToLastBuild: true,
+                allowMissing: true
+            ])
+
             archiveArtifacts(
-                artifacts: 'target/cucumber-reports/**,target/surefire-reports/**',
-                allowEmptyArchive: true
+                artifacts: 'target/cucumber-reports/**,target/surefire-reports/**,screenshot/**/*.png',
+                allowEmptyArchive: true,
+                fingerprint: true
             )
         }
     }
 }
-
-// Verify Jenkins Poll SCM automation
