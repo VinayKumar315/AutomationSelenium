@@ -12,3 +12,6 @@ Feature: SauceDemo checkout
     And the user enters valid customer information
     And the user confirms the order
     Then the order confirmation message should be displayed
+
+  Scenario: TEMPORARY verify Jenkins failure screenshot
+    Given the user triggers a temporary failure for screenshot testing
