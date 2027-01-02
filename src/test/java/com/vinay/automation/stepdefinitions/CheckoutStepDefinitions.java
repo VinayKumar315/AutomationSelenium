@@ -113,8 +113,4 @@ public class CheckoutStepDefinitions {
 
     }
 
-    @Given("the user triggers a temporary failure for screenshot testing")
-public void triggerTemporaryFailureForScreenshotTesting() {
-    Assert.fail("TEMPORARY FAILURE: Testing Jenkins screenshot capture");
-}
 }
