@@ -42,3 +42,5 @@ pipeline {
         }
     }
 }
+
+// Verify Jenkins Poll SCM automation
